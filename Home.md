@@ -1,2 +1,2 @@
-SparkfunQuadStepDriver will be a complete Rust driver library that allow you to use the quadstepper motor driver "Sparkfun QuadStepper"
+SparkfunQuadStepDriver will be a complete Rust driver library that allow you to use the quadstepper motor driver bord: "Sparkfun QuadStepper"
 Datasheet: http://cdn.sparkfun.com/datasheets/Widgets/A4983SETTR-T-Allegro-datasheet-123643.pdf
